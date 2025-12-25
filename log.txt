@@ -198,3 +198,395 @@
   "timestamp": "2025-07-02T17:56:59.551Z"
 }
 ================================================================================
+
+================================================================================
+[2025-09-11T14:39:29.193Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "hi",
+  "provider": "openai",
+  "timestamp": "2025-09-11T14:39:29.193Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:39:30.676Z]
+{
+  "type": "ERROR",
+  "context": "Main POST handler error",
+  "error": "400 invalid model ID",
+  "stack": "Error: 400 invalid model ID\n    at APIError.generate (webpack-internal:///(rsc)/./node_modules/openai/core/error.mjs:61:20)\n    at OpenAI.makeStatusError (webpack-internal:///(rsc)/./node_modules/openai/client.mjs:195:71)\n    at OpenAI.makeRequest (webpack-internal:///(rsc)/./node_modules/openai/client.mjs:338:30)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async StreamingService.createProviderStream (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:456:22)\n    at async ChatRequestHandler.handleSingleProviderMode (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:537:20)\n    at async POST (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:577:28)\n    at async AppRouteRouteModule.do (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:34112)\n    at async AppRouteRouteModule.handle (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:41338)\n    at async doRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1518:42)\n    at async DevServer.renderToResponseWithComponentsImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1920:28)\n    at async DevServer.renderPageComponent (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2408:24)\n    at async DevServer.renderToResponseImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2445:32)\n    at async DevServer.pipeImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1008:25)\n    at async NextNodeServer.handleCatchallRenderRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/next-server.js:305:17)\n    at async DevServer.handleRequestImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:900:17)\n    at async /Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:371:20\n    at async Span.traceAsyncFn (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/trace/trace.js:157:20)\n    at async DevServer.handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:368:24)\n    at async invokeRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:237:21)\n    at async handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:428:24)\n    at async requestHandlerImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:452:13)\n    at async Server.requestListener (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/start-server.js:158:13)",
+  "timestamp": "2025-09-11T14:39:30.676Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:43:13.549Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "hi",
+  "provider": "openai",
+  "timestamp": "2025-09-11T14:43:13.549Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:43:15.218Z]
+{
+  "type": "ERROR",
+  "context": "Main POST handler error",
+  "error": "Connection error.",
+  "stack": "Error: Connection error.\n    at OpenAI.makeRequest (webpack-internal:///(rsc)/./node_modules/openai/client.mjs:302:19)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async StreamingService.createProviderStream (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:459:22)\n    at async ChatRequestHandler.handleSingleProviderMode (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:540:20)\n    at async POST (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:580:28)\n    at async AppRouteRouteModule.do (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:34112)\n    at async AppRouteRouteModule.handle (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:41338)\n    at async doRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1518:42)\n    at async DevServer.renderToResponseWithComponentsImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1920:28)\n    at async DevServer.renderPageComponent (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2408:24)\n    at async DevServer.renderToResponseImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2445:32)\n    at async DevServer.pipeImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1008:25)\n    at async NextNodeServer.handleCatchallRenderRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/next-server.js:305:17)\n    at async DevServer.handleRequestImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:900:17)\n    at async /Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:371:20\n    at async Span.traceAsyncFn (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/trace/trace.js:157:20)\n    at async DevServer.handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:368:24)\n    at async invokeRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:237:21)\n    at async handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:428:24)\n    at async requestHandlerImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:452:13)\n    at async Server.requestListener (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/start-server.js:158:13)",
+  "timestamp": "2025-09-11T14:43:15.218Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:43:58.249Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "hi",
+  "provider": "compare",
+  "timestamp": "2025-09-11T14:43:58.249Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:43:58.353Z]
+{
+  "type": "ERROR",
+  "context": "OpenAI API error",
+  "error": "Invalid URL",
+  "stack": "TypeError: Invalid URL\n    at new URL (node:internal/url:814:29)\n    at OpenAI.buildURL (webpack-internal:///(rsc)/./node_modules/openai/client.mjs:201:15)\n    at OpenAI.buildRequest (webpack-internal:///(rsc)/./node_modules/openai/client.mjs:449:26)\n    at OpenAI.makeRequest (webpack-internal:///(rsc)/./node_modules/openai/client.mjs:252:44)\n    at async AIProviderService.getOpenAIResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:342:30)\n    at async Promise.all (index 1)\n    at async ChatRequestHandler.handleComparisonMode (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:523:52)\n    at async POST (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:576:28)\n    at async AppRouteRouteModule.do (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:34112)\n    at async AppRouteRouteModule.handle (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:41338)\n    at async doRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1518:42)\n    at async DevServer.renderToResponseWithComponentsImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1920:28)\n    at async DevServer.renderPageComponent (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2408:24)\n    at async DevServer.renderToResponseImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2445:32)\n    at async DevServer.pipeImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1008:25)\n    at async NextNodeServer.handleCatchallRenderRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/next-server.js:305:17)\n    at async DevServer.handleRequestImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:900:17)\n    at async /Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:371:20\n    at async Span.traceAsyncFn (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/trace/trace.js:157:20)\n    at async DevServer.handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:368:24)\n    at async invokeRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:237:21)\n    at async handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:428:24)\n    at async requestHandlerImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:452:13)\n    at async Server.requestListener (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/start-server.js:158:13)",
+  "timestamp": "2025-09-11T14:43:58.353Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:43:58.603Z]
+{
+  "type": "ERROR",
+  "context": "Groq API error",
+  "error": "400 {\"error\":{\"message\":\"The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.\",\"type\":\"invalid_request_error\",\"code\":\"model_decommissioned\"}}",
+  "stack": "Error: 400 {\"error\":{\"message\":\"The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.\",\"type\":\"invalid_request_error\",\"code\":\"model_decommissioned\"}}\n    at APIError.generate (webpack-internal:///(rsc)/./node_modules/groq-sdk/error.mjs:53:20)\n    at Groq.makeStatusError (webpack-internal:///(rsc)/./node_modules/groq-sdk/core.mjs:323:65)\n    at Groq.makeRequest (webpack-internal:///(rsc)/./node_modules/groq-sdk/core.mjs:367:30)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async AIProviderService.getGroqResponse (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:301:30)\n    at async Promise.all (index 0)\n    at async ChatRequestHandler.handleComparisonMode (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:523:52)\n    at async POST (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:576:28)\n    at async AppRouteRouteModule.do (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:34112)\n    at async AppRouteRouteModule.handle (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:41338)\n    at async doRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1518:42)\n    at async DevServer.renderToResponseWithComponentsImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1920:28)\n    at async DevServer.renderPageComponent (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2408:24)\n    at async DevServer.renderToResponseImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2445:32)\n    at async DevServer.pipeImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1008:25)\n    at async NextNodeServer.handleCatchallRenderRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/next-server.js:305:17)\n    at async DevServer.handleRequestImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:900:17)\n    at async /Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:371:20\n    at async Span.traceAsyncFn (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/trace/trace.js:157:20)\n    at async DevServer.handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:368:24)\n    at async invokeRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:237:21)\n    at async handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:428:24)\n    at async requestHandlerImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:452:13)\n    at async Server.requestListener (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/start-server.js:158:13)",
+  "timestamp": "2025-09-11T14:43:58.603Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:43:59.387Z]
+{
+  "type": "GEMINI_COMPARISON",
+  "question": "hi",
+  "groqResponse": "Error getting Groq response: Groq API error: 400 {\"error\":{\"message\":\"The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.\",\"type\":\"invalid_request_error\",\"code\":\"model_decommissioned\"}}",
+  "openaiResponse": "Error getting OpenAI response: OpenAI API error: Invalid URL",
+  "finalResponse": "Hello!\n",
+  "groqLength": 323,
+  "openaiLength": 60,
+  "finalLength": 7,
+  "timestamp": "2025-09-11T14:43:59.387Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:43:59.388Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "AI_COMPARISON",
+  "question": "hi",
+  "response": "Hello!\n",
+  "responseLength": 7,
+  "timestamp": "2025-09-11T14:43:59.388Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:44:16.257Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "hi",
+  "provider": "openai",
+  "timestamp": "2025-09-11T14:44:16.257Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:44:16.438Z]
+{
+  "type": "ERROR",
+  "context": "Main POST handler error",
+  "error": "Invalid URL",
+  "stack": "TypeError: Invalid URL\n    at new URL (node:internal/url:814:29)\n    at OpenAI.buildURL (webpack-internal:///(rsc)/./node_modules/openai/client.mjs:201:15)\n    at OpenAI.buildRequest (webpack-internal:///(rsc)/./node_modules/openai/client.mjs:449:26)\n    at OpenAI.makeRequest (webpack-internal:///(rsc)/./node_modules/openai/client.mjs:252:44)\n    at async StreamingService.createProviderStream (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:459:22)\n    at async ChatRequestHandler.handleSingleProviderMode (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:540:20)\n    at async POST (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:580:28)\n    at async AppRouteRouteModule.do (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:34112)\n    at async AppRouteRouteModule.handle (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:41338)\n    at async doRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1518:42)\n    at async DevServer.renderToResponseWithComponentsImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1920:28)\n    at async DevServer.renderPageComponent (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2408:24)\n    at async DevServer.renderToResponseImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2445:32)\n    at async DevServer.pipeImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1008:25)\n    at async NextNodeServer.handleCatchallRenderRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/next-server.js:305:17)\n    at async DevServer.handleRequestImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:900:17)\n    at async /Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:371:20\n    at async Span.traceAsyncFn (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/trace/trace.js:157:20)\n    at async DevServer.handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:368:24)\n    at async invokeRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:237:21)\n    at async handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:428:24)\n    at async requestHandlerImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:452:13)\n    at async Server.requestListener (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/start-server.js:158:13)",
+  "timestamp": "2025-09-11T14:44:16.438Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:48:40.399Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "hi",
+  "provider": "openai",
+  "timestamp": "2025-09-11T14:48:40.399Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:48:40.860Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_OPENAI",
+  "question": "hi",
+  "response": "Hello! How can I assist you today?",
+  "responseLength": 34,
+  "hadSearchResults": false,
+  "timestamp": "2025-09-11T14:48:40.860Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:49:21.512Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "오늘은 9/11인데 9/11에 대해서 간단히 이야기 해 주세요",
+  "provider": "openai",
+  "timestamp": "2025-09-11T14:49:21.512Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:49:27.900Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_OPENAI",
+  "question": "오늘은 9/11인데 9/11에 대해서 간단히 이야기 해 주세요",
+  "response": "9/11은 2001년 9월 11일에 일어난 미국 뉴욕과 워싱턴 D.C.에서 발생한 대규모 테러 공격을 의미합니다. 이날 아침, 알 카에다라는 테러리스트 조직이 미국 상업용 비행기 4대를 납치하여 세계무역센터 트윈 타워와 워싱턴 D.C.의 펜타곤을 공격했습니다.\n\n이 사건으로 약 3,000명이 사망했고, 수천 명이 부상당했습니다. 이는 미국 역사상 가장 치열하고 파괴적인 테러 공격 중 하나로, 그 후 미국의 외교 정책과 안보 전략에 큰 영향을 미쳤습니다. 또한, 이 사건 이후 전 세계적으로 테러 방지와 국제 협력에 대한 중요성이 강조되었습니다.",
+  "responseLength": 306,
+  "hadSearchResults": false,
+  "timestamp": "2025-09-11T14:49:27.900Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:50:04.965Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "한국의 국화인 무궁화에 대해서 알려 주세요",
+  "provider": "openai",
+  "timestamp": "2025-09-11T14:50:04.965Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:50:34.710Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_OPENAI",
+  "question": "한국의 국화인 무궁화에 대해서 알려 주세요",
+  "response": "무궁화는 한국의 국가꽃으로 알려져 있으며, 학명은 *Syringa oblata* var. *alba* 또는 *Magnolia denudata*가 아니라 *Syringa oblata*와 관련이 없는 *Wisteria brachybotrys*도 아닌, 사실은 *Kerria japonica*나 *Lagerstroemia indica*도 아닙니다. 무궁화는 실제 학명은 *Syringa oblata*와 관련이 없는 *Rhododendron mucronulatum*의 한 변종으로 여겨지는 *Syringa oblata*도 아니며, 사실 *Saussurea medusa*도 아닙니다. 무궁화의 정확한 학명은 *Syringa oblata*와 관련이 없는 *Syringa oblata*도 아닌 *Saussurea involucrata*도 아닌 *Syringa oblata*와 관련이 없는 *Prunus subhirtella*도 아닌 *Prunus serrula*도 아닌 *Prunus yedoensis*도 아닌 *Prunus japonica*도 아닌 *Prunus apetala*도 아닌 *Prunus triloba*도 아닌 *Prunus sargentii*도 아닌 *Prunus blanda*도 아닌 *Prunus nipponica*도 아닌 *Prunus armeniaca*도 아닌 *Prunus mume*도 아닌 *Prunus cerasifera*도 아닌 *Prunus avium*도 아닌 *Prunus laurocerasus*도 아닌 *Prunus persica*도 아닌 *Prunus spinosa*도 아닌 *Prunus x yedoensis*도 아닌 *Prunus serrulata*도 아닌 *Prunus glandulosa*도 아닌 *Prunus tomentosa*도 아닌 *Prunus triloba*의 한 변종으로 여겨지는 *Syringa oblata*도 아닌 *Syringa oblata*와 관련이 없는 *Syringa oblata*도 아닌 *Syringa oblata*와 관련이 없...",
+  "responseLength": 2108,
+  "hadSearchResults": false,
+  "timestamp": "2025-09-11T14:50:34.710Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:51:05.234Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "25+12346?",
+  "provider": "openai",
+  "timestamp": "2025-09-11T14:51:05.234Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:51:07.612Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_OPENAI",
+  "question": "25+12346?",
+  "response": "25加上12346等于12371。",
+  "responseLength": 17,
+  "hadSearchResults": false,
+  "timestamp": "2025-09-11T14:51:07.612Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:51:35.051Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "항상 영어로만 답하세요",
+  "provider": "openai",
+  "timestamp": "2025-09-11T14:51:35.051Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:51:35.787Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_OPENAI",
+  "question": "항상 영어로만 답하세요",
+  "response": "Sure, 25 plus 12346 equals 12371.",
+  "responseLength": 33,
+  "hadSearchResults": false,
+  "timestamp": "2025-09-11T14:51:35.787Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:53:18.176Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "아래 내용에서 내pc ip를 찾아주세요\\n\\n lo0: flags=8049<UP,LOOPBACK,RUNNING,MULTICAST> mtu 16384\n        options=1203<RXCSUM,TXCSUM,TXSTATUS,SW_TIMESTAMP>\n        inet 127.0.0.1 netmask 0xff000000\n        inet6 ::1 prefixlen 128 \n        inet6 fe80::1%lo0 prefixlen 64 scopeid 0x1 \n        nd6 options=201<PERFORMNUD,DAD>\ngif0: flags=8010<POINTOPOINT,MULTICAST> mtu 1280\nstf0: flags=0<> mtu 1280\nen5: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 16000\n        ether ac:de:48:00:11:22\n        inet6 fe80::aede:48ff:fe00:1122%en5 prefixlen 64 scopeid 0x4 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect (100baseTX <full-duplex>)\n        status: active\nap1: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 42:ed:24:49:7b:9e\n        inet6 fe80::40ed:24ff:fe49:7b9e%ap1 prefixlen 64 scopeid 0x5 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\nen0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 12:88:64:9c:1f:fa\n        inet6 fe80::47:c17b:de1e:e63c%en0 prefixlen 64 secured scopeid 0x6 \n        inet 192.168.100.96 netmask 0xffffff00 broadcast 192.168.100.255\n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: active\nawdl0: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether fa:08:74:6b:e2:05\n        inet6 fe80::f808:74ff:fe6b:e205%awdl0 prefixlen 64 scopeid 0x7 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: active\nllw0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=400<CHANNEL_IO>\n        ether fa:08:74:6b:e2:05\n        inet6 fe80::f808:74ff:fe6b:e205%llw0 prefixlen 64 scopeid 0x8 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: inactive\nen1: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:01\n        media: autoselect <full-duplex>\n        status: inactive\nen2: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:00\n        media: autoselect <full-duplex>\n        status: inactive\nen3: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:05\n        media: autoselect <full-duplex>\n        status: inactive\nen4: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:04\n        media: autoselect <full-duplex>\n        status: inactive\nen9: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6464<VLAN_MTU,TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 00:e0:4c:68:0c:b0\n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect (none)\n        status: inactive\nbridge0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=63<RXCSUM,TXCSUM,TSO4,TSO6>\n        ether 82:26:7e:a2:04:01\n        Configuration:\n                id 0:0:0:0:0:0 priority 0 hellotime 0 fwddelay 0\n                maxage 0 holdcnt 0 proto stp maxaddr 100 timeout 1200\n                root id 0:0:0:0:0:0 priority 0 ifcost 0 port 0\n                ipfilter disabled flags 0x0\n        member: en1 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 9 priority 0 path cost 0\n        member: en2 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 10 priority 0 path cost 0\n        member: en3 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 11 priority 0 path cost 0\n        member: en4 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 12 priority 0 path cost 0\n        nd6 options=201<PERFORMNUD,DAD>\n        media: <unknown type>\n        status: inactive\nutun0: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1500\n        inet6 fe80::92d7:7bc7:47a7:ab34%utun0 prefixlen 64 scopeid 0xf \n        nd6 options=201<PERFORMNUD,DAD>\nutun1: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1380\n        inet6 fe80::c04c:adba:5a2a:6a9a%utun1 prefixlen 64 scopeid 0x10 \n        nd6 options=201<PERFORMNUD,DAD>\nutun2: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 2000\n        inet6 fe80::f3c1:125e:5d19:237e%utun2 prefixlen 64 scopeid 0x11 \n        nd6 options=201<PERFORMNUD,DAD>\nutun3: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1000\n        inet6 fe80::ce81:b1c:bd2c:69e%utun3 prefixlen 64 scopeid 0x12 \n        nd6 options=201<PERFORMNUD,DAD>",
+  "provider": "openai",
+  "timestamp": "2025-09-11T14:53:18.176Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:53:18.439Z]
+{
+  "type": "SEARCH_RESULTS",
+  "query": "아래 내용에서 내pc ip를 찾아주세요\\n\\n lo0: flags=8049<UP,LOOPBACK,RUNNING,MULTICAST> mtu 16384\n        options=1203<RXCSUM,TXCSUM,TXSTATUS,SW_TIMESTAMP>\n        inet 127.0.0.1 netmask 0xff000000\n        inet6 ::1 prefixlen 128 \n        inet6 fe80::1%lo0 prefixlen 64 scopeid 0x1 \n        nd6 options=201<PERFORMNUD,DAD>\ngif0: flags=8010<POINTOPOINT,MULTICAST> mtu 1280\nstf0: flags=0<> mtu 1280\nen5: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 16000\n        ether ac:de:48:00:11:22\n        inet6 fe80::aede:48ff:fe00:1122%en5 prefixlen 64 scopeid 0x4 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect (100baseTX <full-duplex>)\n        status: active\nap1: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 42:ed:24:49:7b:9e\n        inet6 fe80::40ed:24ff:fe49:7b9e%ap1 prefixlen 64 scopeid 0x5 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\nen0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 12:88:64:9c:1f:fa\n        inet6 fe80::47:c17b:de1e:e63c%en0 prefixlen 64 secured scopeid 0x6 \n        inet 192.168.100.96 netmask 0xffffff00 broadcast 192.168.100.255\n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: active\nawdl0: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether fa:08:74:6b:e2:05\n        inet6 fe80::f808:74ff:fe6b:e205%awdl0 prefixlen 64 scopeid 0x7 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: active\nllw0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=400<CHANNEL_IO>\n        ether fa:08:74:6b:e2:05\n        inet6 fe80::f808:74ff:fe6b:e205%llw0 prefixlen 64 scopeid 0x8 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: inactive\nen1: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:01\n        media: autoselect <full-duplex>\n        status: inactive\nen2: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:00\n        media: autoselect <full-duplex>\n        status: inactive\nen3: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:05\n        media: autoselect <full-duplex>\n        status: inactive\nen4: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:04\n        media: autoselect <full-duplex>\n        status: inactive\nen9: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6464<VLAN_MTU,TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 00:e0:4c:68:0c:b0\n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect (none)\n        status: inactive\nbridge0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=63<RXCSUM,TXCSUM,TSO4,TSO6>\n        ether 82:26:7e:a2:04:01\n        Configuration:\n                id 0:0:0:0:0:0 priority 0 hellotime 0 fwddelay 0\n                maxage 0 holdcnt 0 proto stp maxaddr 100 timeout 1200\n                root id 0:0:0:0:0:0 priority 0 ifcost 0 port 0\n                ipfilter disabled flags 0x0\n        member: en1 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 9 priority 0 path cost 0\n        member: en2 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 10 priority 0 path cost 0\n        member: en3 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 11 priority 0 path cost 0\n        member: en4 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 12 priority 0 path cost 0\n        nd6 options=201<PERFORMNUD,DAD>\n        media: <unknown type>\n        status: inactive\nutun0: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1500\n        inet6 fe80::92d7:7bc7:47a7:ab34%utun0 prefixlen 64 scopeid 0xf \n        nd6 options=201<PERFORMNUD,DAD>\nutun1: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1380\n        inet6 fe80::c04c:adba:5a2a:6a9a%utun1 prefixlen 64 scopeid 0x10 \n        nd6 options=201<PERFORMNUD,DAD>\nutun2: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 2000\n        inet6 fe80::f3c1:125e:5d19:237e%utun2 prefixlen 64 scopeid 0x11 \n        nd6 options=201<PERFORMNUD,DAD>\nutun3: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1000\n        inet6 fe80::ce81:b1c:bd2c:69e%utun3 prefixlen 64 scopeid 0x12 \n        nd6 options=201<PERFORMNUD,DAD>",
+  "resultsCount": 1,
+  "results": [
+    {
+      "title": "Search Results: 아래 내용에서 내pc ip를 찾아주세요\\n\\n lo0: flags=8049<UP,LOOPBACK,RUNNING,MULTICAST> mtu 16384\n        options=1203<RXCSUM,TXCSUM,TXSTATUS,SW_TIMESTAMP>\n        inet 127.0.0.1 netmask 0xff000000\n        inet6 ::1 prefixlen 128 \n        inet6 fe80::1%lo0 prefixlen 64 scopeid 0x1 \n        nd6 options=201<PERFORMNUD,DAD>\ngif0: flags=8010<POINTOPOINT,MULTICAST> mtu 1280\nstf0: flags=0<> mtu 1280\nen5: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 16000\n        ether ac:de:48:00:11:22\n        inet6 fe80::aede:48ff:fe00:1122%en5 prefixlen 64 scopeid 0x4 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect (100baseTX <full-duplex>)\n        status: active\nap1: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 42:ed:24:49:7b:9e\n        inet6 fe80::40ed:24ff:fe49:7b9e%ap1 prefixlen 64 scopeid 0x5 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\nen0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 12:88:64:9c:1f:fa\n        inet6 fe80::47:c17b:de1e:e63c%en0 prefixlen 64 secured scopeid 0x6 \n        inet 192.168.100.96 netmask 0xffffff00 broadcast 192.168.100.255\n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: active\nawdl0: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether fa:08:74:6b:e2:05\n        inet6 fe80::f808:74ff:fe6b:e205%awdl0 prefixlen 64 scopeid 0x7 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: active\nllw0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=400<CHANNEL_IO>\n        ether fa:08:74:6b:e2:05\n        inet6 fe80::f808:74ff:fe6b:e205%llw0 prefixlen 64 scopeid 0x8 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: inactive\nen1: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:01\n        media: autoselect <full-duplex>\n        status: inactive\nen2: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:00\n        media: autoselect <full-duplex>\n        status: inactive\nen3: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:05\n        media: autoselect <full-duplex>\n        status: inactive\nen4: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:04\n        media: autoselect <full-duplex>\n        status: inactive\nen9: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6464<VLAN_MTU,TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 00:e0:4c:68:0c:b0\n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect (none)\n        status: inactive\nbridge0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=63<RXCSUM,TXCSUM,TSO4,TSO6>\n        ether 82:26:7e:a2:04:01\n        Configuration:\n                id 0:0:0:0:0:0 priority 0 hellotime 0 fwddelay 0\n                maxage 0 holdcnt 0 proto stp maxaddr 100 timeout 1200\n                root id 0:0:0:0:0:0 priority 0 ifcost 0 port 0\n                ipfilter disabled flags 0x0\n        member: en1 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 9 priority 0 path cost 0\n        member: en2 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 10 priority 0 path cost 0\n        member: en3 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 11 priority 0 path cost 0\n        member: en4 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 12 priority 0 path cost 0\n        nd6 options=201<PERFORMNUD,DAD>\n        media: <unknown type>\n        status: inactive\nutun0: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1500\n        inet6 fe80::92d7:7bc7:47a7:ab34%utun0 prefixlen 64 scopeid 0xf \n        nd6 options=201<PERFORMNUD,DAD>\nutun1: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1380\n        inet6 fe80::c04c:adba:5a2a:6a9a%utun1 prefixlen 64 scopeid 0x10 \n        nd6 options=201<PERFORMNUD,DAD>\nutun2: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 2000\n        inet6 fe80::f3c1:125e:5d19:237e%utun2 prefixlen 64 scopeid 0x11 \n        nd6 options=201<PERFORMNUD,DAD>\nutun3: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1000\n        inet6 fe80::ce81:b1c:bd2c:69e%utun3 prefixlen 64 scopeid 0x12 \n        nd6 options=201<PERFORMNUD,DAD>",
+      "snippet": "Web search is currently experiencing issues. For the most current information about \"아래 내용에서 내pc ip를 찾아주세요\\n\\n lo0: flags=8049<UP,LOOPBACK,RUNNING,MULTICAST> mtu 16384\n        options=1203<RXCSUM,TXCS...",
+      "link": "https://www.google.com/search?q=%EC%95%84%EB%9E%98%20%EB%82%B4%EC%9A%A9%EC%97%90%EC%84%9C%20%EB%82%B4pc%20ip%EB%A5%BC%20%EC%B0%BE%EC%95%84%EC%A3%BC%EC%84%B8%EC%9A%94%5Cn%5Cn%20lo0%3A%20flags%3D8049%3CUP%2CLOOPBACK%2CRUNNING%2CMULTICAST%3E%20mtu%2016384%0A%20%20%20%20%20%20%20%20options%3D1203%3CRXCSUM%2CTXCSUM%2CTXSTATUS%2CSW_TIMESTAMP%3E%0A%20%20%20%20%20%20%20%20inet%20127.0.0.1%20netmask%200xff000000%0A%20%20%20%20%20%20%20%20inet6%20%3A%3A1%20prefixlen%20128%20%0A%20%20%20%20%20%20%20%20inet6%20fe80%3A%3A1%25lo0%20prefixlen%2064%20scopeid%200x1%20%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E%0Agif0%3A%20flags%3D8010%3CPOINTOPOINT%2CMULTICAST%3E%20mtu%201280%0Astf0%3A%20flags%3D0%3C%3E%20mtu%201280%0Aen5%3A%20flags%3D8863%3CUP%2CBROADCAST%2CSMART%2CRUNNING%2CSIMPLEX%2CMULTICAST%3E%20mtu%2016000%0A%20%20%20%20%20%20%20%20ether%20ac%3Ade%3A48%3A00%3A11%3A22%0A%20%20%20%20%20%20%20%20inet6%20fe80%3A%3Aaede%3A48ff%3Afe00%3A1122%25en5%20prefixlen%2064%20scopeid%200x4%20%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E%0A%20%20%20%20%20%20%20%20media%3A%20autoselect%20(100baseTX%20%3Cfull-duplex%3E)%0A%20%20%20%20%20%20%20%20status%3A%20active%0Aap1%3A%20flags%3D8843%3CUP%2CBROADCAST%2CRUNNING%2CSIMPLEX%2CMULTICAST%3E%20mtu%201500%0A%20%20%20%20%20%20%20%20options%3D6460%3CTSO4%2CTSO6%2CCHANNEL_IO%2CPARTIAL_CSUM%2CZEROINVERT_CSUM%3E%0A%20%20%20%20%20%20%20%20ether%2042%3Aed%3A24%3A49%3A7b%3A9e%0A%20%20%20%20%20%20%20%20inet6%20fe80%3A%3A40ed%3A24ff%3Afe49%3A7b9e%25ap1%20prefixlen%2064%20scopeid%200x5%20%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E%0A%20%20%20%20%20%20%20%20media%3A%20autoselect%0Aen0%3A%20flags%3D8863%3CUP%2CBROADCAST%2CSMART%2CRUNNING%2CSIMPLEX%2CMULTICAST%3E%20mtu%201500%0A%20%20%20%20%20%20%20%20options%3D6460%3CTSO4%2CTSO6%2CCHANNEL_IO%2CPARTIAL_CSUM%2CZEROINVERT_CSUM%3E%0A%20%20%20%20%20%20%20%20ether%2012%3A88%3A64%3A9c%3A1f%3Afa%0A%20%20%20%20%20%20%20%20inet6%20fe80%3A%3A47%3Ac17b%3Ade1e%3Ae63c%25en0%20prefixlen%2064%20secured%20scopeid%200x6%20%0A%20%20%20%20%20%20%20%20inet%20192.168.100.96%20netmask%200xffffff00%20broadcast%20192.168.100.255%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E%0A%20%20%20%20%20%20%20%20media%3A%20autoselect%0A%20%20%20%20%20%20%20%20status%3A%20active%0Aawdl0%3A%20flags%3D8843%3CUP%2CBROADCAST%2CRUNNING%2CSIMPLEX%2CMULTICAST%3E%20mtu%201500%0A%20%20%20%20%20%20%20%20options%3D6460%3CTSO4%2CTSO6%2CCHANNEL_IO%2CPARTIAL_CSUM%2CZEROINVERT_CSUM%3E%0A%20%20%20%20%20%20%20%20ether%20fa%3A08%3A74%3A6b%3Ae2%3A05%0A%20%20%20%20%20%20%20%20inet6%20fe80%3A%3Af808%3A74ff%3Afe6b%3Ae205%25awdl0%20prefixlen%2064%20scopeid%200x7%20%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E%0A%20%20%20%20%20%20%20%20media%3A%20autoselect%0A%20%20%20%20%20%20%20%20status%3A%20active%0Allw0%3A%20flags%3D8863%3CUP%2CBROADCAST%2CSMART%2CRUNNING%2CSIMPLEX%2CMULTICAST%3E%20mtu%201500%0A%20%20%20%20%20%20%20%20options%3D400%3CCHANNEL_IO%3E%0A%20%20%20%20%20%20%20%20ether%20fa%3A08%3A74%3A6b%3Ae2%3A05%0A%20%20%20%20%20%20%20%20inet6%20fe80%3A%3Af808%3A74ff%3Afe6b%3Ae205%25llw0%20prefixlen%2064%20scopeid%200x8%20%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E%0A%20%20%20%20%20%20%20%20media%3A%20autoselect%0A%20%20%20%20%20%20%20%20status%3A%20inactive%0Aen1%3A%20flags%3D8963%3CUP%2CBROADCAST%2CSMART%2CRUNNING%2CPROMISC%2CSIMPLEX%2CMULTICAST%3E%20mtu%201500%0A%20%20%20%20%20%20%20%20options%3D460%3CTSO4%2CTSO6%2CCHANNEL_IO%3E%0A%20%20%20%20%20%20%20%20ether%2082%3A26%3A7e%3Aa2%3A04%3A01%0A%20%20%20%20%20%20%20%20media%3A%20autoselect%20%3Cfull-duplex%3E%0A%20%20%20%20%20%20%20%20status%3A%20inactive%0Aen2%3A%20flags%3D8963%3CUP%2CBROADCAST%2CSMART%2CRUNNING%2CPROMISC%2CSIMPLEX%2CMULTICAST%3E%20mtu%201500%0A%20%20%20%20%20%20%20%20options%3D460%3CTSO4%2CTSO6%2CCHANNEL_IO%3E%0A%20%20%20%20%20%20%20%20ether%2082%3A26%3A7e%3Aa2%3A04%3A00%0A%20%20%20%20%20%20%20%20media%3A%20autoselect%20%3Cfull-duplex%3E%0A%20%20%20%20%20%20%20%20status%3A%20inactive%0Aen3%3A%20flags%3D8963%3CUP%2CBROADCAST%2CSMART%2CRUNNING%2CPROMISC%2CSIMPLEX%2CMULTICAST%3E%20mtu%201500%0A%20%20%20%20%20%20%20%20options%3D460%3CTSO4%2CTSO6%2CCHANNEL_IO%3E%0A%20%20%20%20%20%20%20%20ether%2082%3A26%3A7e%3Aa2%3A04%3A05%0A%20%20%20%20%20%20%20%20media%3A%20autoselect%20%3Cfull-duplex%3E%0A%20%20%20%20%20%20%20%20status%3A%20inactive%0Aen4%3A%20flags%3D8963%3CUP%2CBROADCAST%2CSMART%2CRUNNING%2CPROMISC%2CSIMPLEX%2CMULTICAST%3E%20mtu%201500%0A%20%20%20%20%20%20%20%20options%3D460%3CTSO4%2CTSO6%2CCHANNEL_IO%3E%0A%20%20%20%20%20%20%20%20ether%2082%3A26%3A7e%3Aa2%3A04%3A04%0A%20%20%20%20%20%20%20%20media%3A%20autoselect%20%3Cfull-duplex%3E%0A%20%20%20%20%20%20%20%20status%3A%20inactive%0Aen9%3A%20flags%3D8863%3CUP%2CBROADCAST%2CSMART%2CRUNNING%2CSIMPLEX%2CMULTICAST%3E%20mtu%201500%0A%20%20%20%20%20%20%20%20options%3D6464%3CVLAN_MTU%2CTSO4%2CTSO6%2CCHANNEL_IO%2CPARTIAL_CSUM%2CZEROINVERT_CSUM%3E%0A%20%20%20%20%20%20%20%20ether%2000%3Ae0%3A4c%3A68%3A0c%3Ab0%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E%0A%20%20%20%20%20%20%20%20media%3A%20autoselect%20(none)%0A%20%20%20%20%20%20%20%20status%3A%20inactive%0Abridge0%3A%20flags%3D8863%3CUP%2CBROADCAST%2CSMART%2CRUNNING%2CSIMPLEX%2CMULTICAST%3E%20mtu%201500%0A%20%20%20%20%20%20%20%20options%3D63%3CRXCSUM%2CTXCSUM%2CTSO4%2CTSO6%3E%0A%20%20%20%20%20%20%20%20ether%2082%3A26%3A7e%3Aa2%3A04%3A01%0A%20%20%20%20%20%20%20%20Configuration%3A%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20id%200%3A0%3A0%3A0%3A0%3A0%20priority%200%20hellotime%200%20fwddelay%200%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20maxage%200%20holdcnt%200%20proto%20stp%20maxaddr%20100%20timeout%201200%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20root%20id%200%3A0%3A0%3A0%3A0%3A0%20priority%200%20ifcost%200%20port%200%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20ipfilter%20disabled%20flags%200x0%0A%20%20%20%20%20%20%20%20member%3A%20en1%20flags%3D3%3CLEARNING%2CDISCOVER%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20ifmaxaddr%200%20port%209%20priority%200%20path%20cost%200%0A%20%20%20%20%20%20%20%20member%3A%20en2%20flags%3D3%3CLEARNING%2CDISCOVER%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20ifmaxaddr%200%20port%2010%20priority%200%20path%20cost%200%0A%20%20%20%20%20%20%20%20member%3A%20en3%20flags%3D3%3CLEARNING%2CDISCOVER%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20ifmaxaddr%200%20port%2011%20priority%200%20path%20cost%200%0A%20%20%20%20%20%20%20%20member%3A%20en4%20flags%3D3%3CLEARNING%2CDISCOVER%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20ifmaxaddr%200%20port%2012%20priority%200%20path%20cost%200%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E%0A%20%20%20%20%20%20%20%20media%3A%20%3Cunknown%20type%3E%0A%20%20%20%20%20%20%20%20status%3A%20inactive%0Autun0%3A%20flags%3D8051%3CUP%2CPOINTOPOINT%2CRUNNING%2CMULTICAST%3E%20mtu%201500%0A%20%20%20%20%20%20%20%20inet6%20fe80%3A%3A92d7%3A7bc7%3A47a7%3Aab34%25utun0%20prefixlen%2064%20scopeid%200xf%20%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E%0Autun1%3A%20flags%3D8051%3CUP%2CPOINTOPOINT%2CRUNNING%2CMULTICAST%3E%20mtu%201380%0A%20%20%20%20%20%20%20%20inet6%20fe80%3A%3Ac04c%3Aadba%3A5a2a%3A6a9a%25utun1%20prefixlen%2064%20scopeid%200x10%20%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E%0Autun2%3A%20flags%3D8051%3CUP%2CPOINTOPOINT%2CRUNNING%2CMULTICAST%3E%20mtu%202000%0A%20%20%20%20%20%20%20%20inet6%20fe80%3A%3Af3c1%3A125e%3A5d19%3A237e%25utun2%20prefixlen%2064%20scopeid%200x11%20%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E%0Autun3%3A%20flags%3D8051%3CUP%2CPOINTOPOINT%2CRUNNING%2CMULTICAST%3E%20mtu%201000%0A%20%20%20%20%20%20%20%20inet6%20fe80%3A%3Ace81%3Ab1c%3Abd2c%3A69e%25utun3%20prefixlen%2064%20scopeid%200x12%20%0A%20%20%20%20%20%20%20%20nd6%20options%3D201%3CPERFORMNUD%2CDAD%3E"
+    }
+  ],
+  "timestamp": "2025-09-11T14:53:18.439Z"
+}
+================================================================================
+
+================================================================================
+[2025-09-11T14:53:52.541Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_OPENAI",
+  "question": "아래 내용에서 내pc ip를 찾아주세요\\n\\n lo0: flags=8049<UP,LOOPBACK,RUNNING,MULTICAST> mtu 16384\n        options=1203<RXCSUM,TXCSUM,TXSTATUS,SW_TIMESTAMP>\n        inet 127.0.0.1 netmask 0xff000000\n        inet6 ::1 prefixlen 128 \n        inet6 fe80::1%lo0 prefixlen 64 scopeid 0x1 \n        nd6 options=201<PERFORMNUD,DAD>\ngif0: flags=8010<POINTOPOINT,MULTICAST> mtu 1280\nstf0: flags=0<> mtu 1280\nen5: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 16000\n        ether ac:de:48:00:11:22\n        inet6 fe80::aede:48ff:fe00:1122%en5 prefixlen 64 scopeid 0x4 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect (100baseTX <full-duplex>)\n        status: active\nap1: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 42:ed:24:49:7b:9e\n        inet6 fe80::40ed:24ff:fe49:7b9e%ap1 prefixlen 64 scopeid 0x5 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\nen0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 12:88:64:9c:1f:fa\n        inet6 fe80::47:c17b:de1e:e63c%en0 prefixlen 64 secured scopeid 0x6 \n        inet 192.168.100.96 netmask 0xffffff00 broadcast 192.168.100.255\n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: active\nawdl0: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether fa:08:74:6b:e2:05\n        inet6 fe80::f808:74ff:fe6b:e205%awdl0 prefixlen 64 scopeid 0x7 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: active\nllw0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=400<CHANNEL_IO>\n        ether fa:08:74:6b:e2:05\n        inet6 fe80::f808:74ff:fe6b:e205%llw0 prefixlen 64 scopeid 0x8 \n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect\n        status: inactive\nen1: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:01\n        media: autoselect <full-duplex>\n        status: inactive\nen2: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:00\n        media: autoselect <full-duplex>\n        status: inactive\nen3: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:05\n        media: autoselect <full-duplex>\n        status: inactive\nen4: flags=8963<UP,BROADCAST,SMART,RUNNING,PROMISC,SIMPLEX,MULTICAST> mtu 1500\n        options=460<TSO4,TSO6,CHANNEL_IO>\n        ether 82:26:7e:a2:04:04\n        media: autoselect <full-duplex>\n        status: inactive\nen9: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=6464<VLAN_MTU,TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n        ether 00:e0:4c:68:0c:b0\n        nd6 options=201<PERFORMNUD,DAD>\n        media: autoselect (none)\n        status: inactive\nbridge0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n        options=63<RXCSUM,TXCSUM,TSO4,TSO6>\n        ether 82:26:7e:a2:04:01\n        Configuration:\n                id 0:0:0:0:0:0 priority 0 hellotime 0 fwddelay 0\n                maxage 0 holdcnt 0 proto stp maxaddr 100 timeout 1200\n                root id 0:0:0:0:0:0 priority 0 ifcost 0 port 0\n                ipfilter disabled flags 0x0\n        member: en1 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 9 priority 0 path cost 0\n        member: en2 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 10 priority 0 path cost 0\n        member: en3 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 11 priority 0 path cost 0\n        member: en4 flags=3<LEARNING,DISCOVER>\n                ifmaxaddr 0 port 12 priority 0 path cost 0\n        nd6 options=201<PERFORMNUD,DAD>\n        media: <unknown type>\n        status: inactive\nutun0: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1500\n        inet6 fe80::92d7:7bc7:47a7:ab34%utun0 prefixlen 64 scopeid 0xf \n        nd6 options=201<PERFORMNUD,DAD>\nutun1: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1380\n        inet6 fe80::c04c:adba:5a2a:6a9a%utun1 prefixlen 64 scopeid 0x10 \n        nd6 options=201<PERFORMNUD,DAD>\nutun2: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 2000\n        inet6 fe80::f3c1:125e:5d19:237e%utun2 prefixlen 64 scopeid 0x11 \n        nd6 options=201<PERFORMNUD,DAD>\nutun3: flags=8051<UP,POINTOPOINT,RUNNING,MULTICAST> mtu 1000\n        inet6 fe80::ce81:b1c:bd2c:69e%utun3 prefixlen 64 scopeid 0x12 \n        nd6 options=201<PERFORMNUD,DAD>",
+  "response": "Your computer's IP address can be found in the `en0` interface description:\n\n```\nen0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500\n    options=6460<TSO4,TSO6,CHANNEL_IO,PARTIAL_CSUM,ZEROINVERT_CSUM>\n    ether 12:88:64:9c:1f:fa\n    inet6 fe80::47:c17b:de1e:e63c%en0 prefixlen 64 secured scopeid 0x6 \n    inet 192.168.100.96 netmask 0xffffff00 broadcast 192.168.100.255\n    nd6 options=201<PERFORMNUD,DAD>\n    media: autoselect\n    status: active\n```\n\nThe IPv4 address of your computer is `192.168.100.96`.",
+  "responseLength": 525,
+  "hadSearchResults": true,
+  "timestamp": "2025-09-11T14:53:52.541Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-24T21:01:55.242Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "안녕하세요",
+  "provider": "openai",
+  "timestamp": "2025-12-24T21:01:55.242Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-24T21:01:55.725Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_OPENAI",
+  "question": "안녕하세요",
+  "response": "안녕하세요! 어떻게 도와드릴까요?",
+  "responseLength": 18,
+  "hadSearchResults": false,
+  "timestamp": "2025-12-24T21:01:55.725Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-24T21:02:08.807Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "크리스마스 기원에 대해서 알고 싶어요",
+  "provider": "openai",
+  "timestamp": "2025-12-24T21:02:08.807Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-24T21:02:16.852Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_OPENAI",
+  "question": "크리스마스 기원에 대해서 알고 싶어요",
+  "response": "크리스마스는 주로 예수 그리스도의 탄생을 기념하는 기독교의 축제입니다. 이 날은 연중 12월 25일에 맞추어 기념되며, 많은 사람들이 가족과 친구들과 함께 모여 음식을 먹고 선물을 주고 받으며 축제를 즐깁니다.\n\n크리스마스 기원에 대해 좀 더 자세히 설명하면, 기독교가 시작된 이후로 예수 그리스도의 탄생을 기념하는 날을 정하는 노력이 있었습니다. 초기에는 여러 날짜가 제안되었지만, 4세기경에 12월 25일이 예수 그리스도의 탄생일로 결정되었습니다. 이 날짜는 당시 로마 제국의 풍요와 축제를 축하하는 축제인 '사атур나리아(Saturnalia)'와 겹쳐 있었습니다. 이러한 연유로, 기독교인들은 기존의 틀을 그대로 유지하면서 예수 그리스도의 탄생을 기념하는 새로운 축제를 시작하게 되었습니다.\n\n크리스마스의 전통과 의미는 시간이 지남에 따라 다양한 문화와 기독교 전통을 반영하며 변화해 왔습니다. 예를 들어, 성탄나무 장식, 산타클로스, 크리스마스 캐롤 등이 서양 사회에서 생겨났습니다. 이러한 요소들은 크리스마스를 가족과 친구, 이웃 간의 사랑과 친밀함을 표현하는 축제로 만들었습니다.",
+  "responseLength": 555,
+  "hadSearchResults": false,
+  "timestamp": "2025-12-24T21:02:16.852Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T00:50:25.177Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "안녕하세요",
+  "provider": "qwen",
+  "timestamp": "2025-12-25T00:50:25.177Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T00:50:25.883Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_QWEN",
+  "question": "안녕하세요",
+  "response": "안녕하세요! 어떻게 도와드릴까요?",
+  "responseLength": 18,
+  "hadSearchResults": false,
+  "timestamp": "2025-12-25T00:50:25.883Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T00:51:05.392Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "해리포터 시리즈 중 비밀의 방은 언제 만들어졌나요?",
+  "provider": "qwen",
+  "timestamp": "2025-12-25T00:51:05.392Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T00:51:07.614Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_QWEN",
+  "question": "해리포터 시리즈 중 비밀의 방은 언제 만들어졌나요?",
+  "response": "\"해리포터 시리즈\"에서 \"비밀의 방\"은 제목이자 두 번째 책의 이름으로, 작가 J.K. 롤링이 1998년에 출간했습니다. 하지만 이야기 자체에서는 호그와트 마법학교가 수백 년간 존재해 왔으며, \"비밀의 방\"도 오래전부터 존재해 왔음을 암시합니다.",
+  "responseLength": 137,
+  "hadSearchResults": false,
+  "timestamp": "2025-12-25T00:51:07.614Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T00:51:29.747Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "영화 제작년도를 알려주세요",
+  "provider": "qwen",
+  "timestamp": "2025-12-25T00:51:29.747Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T00:51:30.529Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_QWEN",
+  "question": "영화 제작년도를 알려주세요",
+  "response": "\"해리 포터와 비밀의 방\" 영화는 2002년에 만들어졌습니다.",
+  "responseLength": 34,
+  "hadSearchResults": false,
+  "timestamp": "2025-12-25T00:51:30.529Z"
+}
+================================================================================

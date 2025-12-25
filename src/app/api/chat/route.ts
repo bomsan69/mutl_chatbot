@@ -33,7 +33,7 @@ interface ProviderConfig {
 // Configuration
 const PROVIDER_CONFIGS: Record<string, ProviderConfig> = {
   groq: {
-    model: 'llama3-8b-8192',
+    model: 'openai/gpt-oss-20b',
     temperature: 0.7,
     max_tokens: 1000,
   },
@@ -43,7 +43,7 @@ const PROVIDER_CONFIGS: Record<string, ProviderConfig> = {
     max_tokens: 1000,
   },
   gemini: {
-    model: 'gemini-1.5-flash',
+    model: 'gemini-2.5-flash',
     temperature: 0.7,
     max_tokens: 1000,
   },
@@ -55,8 +55,12 @@ const initializeClients = () => {
     apiKey: process.env.GROQ_API_KEY,
   });
 
-  const qwen_api_key = "ccie1103!!!"
-  const qwen_api_base = "http://openai.aifreechatbot.com/v1"
+  const qwen_api_key = process.env.QWEN_API_KEY;
+  const qwen_api_base = process.env.QWEN_API_BASE;
+
+  if (!qwen_api_key || !qwen_api_base) {
+    throw new Error('QWEN_API_KEY and QWEN_API_BASE must be defined in your environment');
+  }
 
   const qwen = new OpenAI({
     apiKey: qwen_api_key,

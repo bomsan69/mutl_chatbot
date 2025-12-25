@@ -590,3 +590,114 @@
   "timestamp": "2025-12-25T00:51:30.529Z"
 }
 ================================================================================
+
+================================================================================
+[2025-12-25T01:10:30.879Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "안녕하세요",
+  "provider": "groq",
+  "timestamp": "2025-12-25T01:10:30.879Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T01:10:31.291Z]
+{
+  "type": "ERROR",
+  "context": "Main POST handler error",
+  "error": "400 {\"error\":{\"message\":\"The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.\",\"type\":\"invalid_request_error\",\"code\":\"model_decommissioned\"}}",
+  "stack": "Error: 400 {\"error\":{\"message\":\"The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.\",\"type\":\"invalid_request_error\",\"code\":\"model_decommissioned\"}}\n    at APIError.generate (webpack-internal:///(rsc)/./node_modules/groq-sdk/error.mjs:53:20)\n    at Groq.makeStatusError (webpack-internal:///(rsc)/./node_modules/groq-sdk/core.mjs:323:65)\n    at Groq.makeRequest (webpack-internal:///(rsc)/./node_modules/groq-sdk/core.mjs:367:30)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async StreamingService.createProviderStream (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:462:22)\n    at async ChatRequestHandler.handleSingleProviderMode (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:535:20)\n    at async POST (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:575:28)\n    at async AppRouteRouteModule.do (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:34112)\n    at async AppRouteRouteModule.handle (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:41338)\n    at async doRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1518:42)\n    at async DevServer.renderToResponseWithComponentsImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1920:28)\n    at async DevServer.renderPageComponent (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2408:24)\n    at async DevServer.renderToResponseImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2445:32)\n    at async DevServer.pipeImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1008:25)\n    at async NextNodeServer.handleCatchallRenderRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/next-server.js:305:17)\n    at async DevServer.handleRequestImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:900:17)\n    at async /Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:371:20\n    at async Span.traceAsyncFn (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/trace/trace.js:157:20)\n    at async DevServer.handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:368:24)\n    at async invokeRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:237:21)\n    at async handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:428:24)\n    at async requestHandlerImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:452:13)\n    at async Server.requestListener (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/start-server.js:158:13)",
+  "timestamp": "2025-12-25T01:10:31.291Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T01:10:42.968Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "안녕하세요",
+  "provider": "qwen",
+  "timestamp": "2025-12-25T01:10:42.968Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T01:10:43.467Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_QWEN",
+  "question": "안녕하세요",
+  "response": "안녕하세요! 어떻게 도와드릴까요?",
+  "responseLength": 18,
+  "hadSearchResults": false,
+  "timestamp": "2025-12-25T01:10:43.467Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T01:10:57.789Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "내일 뉴욕 날씨를 알려주세요",
+  "provider": "qwen",
+  "timestamp": "2025-12-25T01:10:57.789Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T01:10:59.372Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_QWEN",
+  "question": "내일 뉴욕 날씨를 알려주세요",
+  "response": "죄송합니다, 하지만 저는 실시간 정보나 특정 지역의 날씨 정보를 제공할 수 없습니다. 내일 뉴욕의 날씨 정보를 확인하려면, 최신 날씨 정보를 제공하는 웹사이트나 앱을 확인해 보시는 것이 가장 좋습니다.",
+  "responseLength": 112,
+  "hadSearchResults": false,
+  "timestamp": "2025-12-25T01:10:59.372Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T01:11:27.810Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "당신은 검색 기능이 있지 않나요?",
+  "provider": "qwen",
+  "timestamp": "2025-12-25T01:11:27.810Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T01:11:30.939Z]
+{
+  "type": "FINAL_RESPONSE",
+  "responseType": "SINGLE_PROVIDER_QWEN",
+  "question": "당신은 검색 기능이 있지 않나요?",
+  "response": "죄송합니다, 저는 실시간 데이터나 인터넷 검색 기능을 직접 사용하지 않습니다. 그러므로 특정 시간의 날씨 정보를 제공할 수 없습니다. 그러나 다음의 웹사이트나 앱을 이용하여 뉴욕의 내일 날씨 정보를 확인하실 수 있습니다:\n\n1. [Weather.com](https://weather.com/)\n2. [The Weather Channel](https://www.weatherchannel.co.kr/)\n3. Google 날씨 검색 (예: \"Tomorrow's weather in New York\")\n\n이러한 플랫폼을 통해 가장 정확한 정보를 얻으실 수 있을 것입니다.",
+  "responseLength": 316,
+  "hadSearchResults": false,
+  "timestamp": "2025-12-25T01:11:30.939Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T01:11:46.989Z]
+{
+  "type": "CUSTOMER_QUESTION",
+  "question": "hi",
+  "provider": "groq",
+  "timestamp": "2025-12-25T01:11:46.989Z"
+}
+================================================================================
+
+================================================================================
+[2025-12-25T01:11:47.265Z]
+{
+  "type": "ERROR",
+  "context": "Main POST handler error",
+  "error": "400 {\"error\":{\"message\":\"The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.\",\"type\":\"invalid_request_error\",\"code\":\"model_decommissioned\"}}",
+  "stack": "Error: 400 {\"error\":{\"message\":\"The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.\",\"type\":\"invalid_request_error\",\"code\":\"model_decommissioned\"}}\n    at APIError.generate (webpack-internal:///(rsc)/./node_modules/groq-sdk/error.mjs:53:20)\n    at Groq.makeStatusError (webpack-internal:///(rsc)/./node_modules/groq-sdk/core.mjs:323:65)\n    at Groq.makeRequest (webpack-internal:///(rsc)/./node_modules/groq-sdk/core.mjs:367:30)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async StreamingService.createProviderStream (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:462:22)\n    at async ChatRequestHandler.handleSingleProviderMode (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:535:20)\n    at async POST (webpack-internal:///(rsc)/./src/app/api/chat/route.ts:575:28)\n    at async AppRouteRouteModule.do (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:34112)\n    at async AppRouteRouteModule.handle (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/compiled/next-server/app-route.runtime.dev.js:26:41338)\n    at async doRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1518:42)\n    at async DevServer.renderToResponseWithComponentsImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1920:28)\n    at async DevServer.renderPageComponent (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2408:24)\n    at async DevServer.renderToResponseImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:2445:32)\n    at async DevServer.pipeImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:1008:25)\n    at async NextNodeServer.handleCatchallRenderRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/next-server.js:305:17)\n    at async DevServer.handleRequestImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/base-server.js:900:17)\n    at async /Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:371:20\n    at async Span.traceAsyncFn (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/trace/trace.js:157:20)\n    at async DevServer.handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/dev/next-dev-server.js:368:24)\n    at async invokeRender (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:237:21)\n    at async handleRequest (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:428:24)\n    at async requestHandlerImpl (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/router-server.js:452:13)\n    at async Server.requestListener (/Users/jeahyungchung/Project/cloude_code/chatbot/node_modules/next/dist/server/lib/start-server.js:158:13)",
+  "timestamp": "2025-12-25T01:11:47.265Z"
+}
+================================================================================

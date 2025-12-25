@@ -11,7 +11,7 @@ export default function Home() {
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
-  const [provider, setProvider] = useState<'groq' | 'openai' | 'compare'>('compare');
+  const [provider, setProvider] = useState<'groq' | 'qwen' | 'compare'>('compare');
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
   const scrollToBottom = () => {
@@ -112,13 +112,13 @@ export default function Home() {
             <select
               id="provider"
               value={provider}
-              onChange={(e) => setProvider(e.target.value as 'groq' | 'openai' | 'compare')}
+              onChange={(e) => setProvider(e.target.value as 'groq' | 'qwen' | 'compare')}
               className="px-3 py-1 border border-gray-300 dark:border-gray-600 rounded-md text-sm bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
               disabled={isLoading}
             >
               <option value="compare">AI Comparison (Best Answer)</option>
               <option value="groq">Groq Only</option>
-              <option value="openai">OpenAI Only</option>
+              <option value="qwen">Qwen Only</option>
             </select>
           </div>
         </div>

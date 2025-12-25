@@ -15,7 +15,7 @@ interface ChatMessage {
 
 interface ChatRequest {
   messages: ChatMessage[];
-  provider?: 'groq' | 'openai' | 'compare';
+  provider?: 'groq' | 'qwen' | 'compare';
 }
 
 interface SearchResult {
@@ -37,8 +37,8 @@ const PROVIDER_CONFIGS: Record<string, ProviderConfig> = {
     temperature: 0.7,
     max_tokens: 1000,
   },
-  openai: {
-    model: 'gpt-4o-mini',
+  qwen: {
+    model: 'Qwen/Qwen2.5-14B-Instruct',
     temperature: 0.7,
     max_tokens: 1000,
   },
@@ -55,23 +55,33 @@ const initializeClients = () => {
     apiKey: process.env.GROQ_API_KEY,
   });
 
-  const openai = new OpenAI({
-    apiKey: process.env.OPENAI_API_KEY,
+  const qwen_api_key = "ccie1103!!!"
+  const qwen_api_base = "http://openai.aifreechatbot.com/v1"
+
+  const qwen = new OpenAI({
+    apiKey: qwen_api_key,
+    baseURL: qwen_api_base
   });
 
   const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY || '');
   const geminiModel = genAI.getGenerativeModel({ model: PROVIDER_CONFIGS.gemini.model });
 
-  return { groq, openai, geminiModel };
+  return { groq, qwen, geminiModel };
 };
 
-const { groq, openai, geminiModel } = initializeClients();
+const { groq, qwen, geminiModel } = initializeClients();
+
+interface LogData {
+  type: string;
+  timestamp: string;
+  [key: string]: unknown; // Allow any string key with unknown value
+}
 
 // Debug Logger
 class DebugLogger {
   private static logPath = path.join(process.cwd(), 'log.txt');
 
-  static async log(data: any): Promise<void> {
+  static async log(data: LogData): Promise<void> {
     try {
       const timestamp = new Date().toISOString();
       const logEntry = `\n${'='.repeat(80)}\n[${timestamp}]\n${JSON.stringify(data, null, 2)}\n${'='.repeat(80)}\n`;
@@ -116,21 +126,21 @@ class DebugLogger {
     });
   }
 
-  static async logComparison(groqResponse: string, openaiResponse: string, finalResponse: string, question: string): Promise<void> {
+  static async logComparison(groqResponse: string, qwenResponse: string, finalResponse: string, question: string): Promise<void> {
     await this.log({
       type: 'GEMINI_COMPARISON',
       question,
       groqResponse: groqResponse.substring(0, 500) + (groqResponse.length > 500 ? '...' : ''),
-      openaiResponse: openaiResponse.substring(0, 500) + (openaiResponse.length > 500 ? '...' : ''),
+      qwenResponse: qwenResponse.substring(0, 500) + (qwenResponse.length > 500 ? '...' : ''),
       finalResponse: finalResponse.substring(0, 1000) + (finalResponse.length > 1000 ? '...' : ''),
       groqLength: groqResponse.length,
-      openaiLength: openaiResponse.length,
+      qwenLength: qwenResponse.length,
       finalLength: finalResponse.length,
       timestamp: new Date().toISOString()
     });
   }
 
-  static async logError(error: any, context: string): Promise<void> {
+  static async logError(error: unknown, context: string): Promise<void> {
     await this.log({
       type: 'ERROR',
       context,
@@ -184,7 +194,7 @@ class WebSearchClient {
       // If DuckDuckGo doesn't work, try alternative approach
       if (searchResults.length === 0) {
         console.log('DuckDuckGo search failed, trying alternative approach...');
-        return await this.fallbackSearch(query, limit);
+        return await this.fallbackSearch(query);
       }
 
       console.log(`Web search returned ${searchResults.length} results`);
@@ -192,11 +202,11 @@ class WebSearchClient {
     } catch (error) {
       console.error('Web search error:', error);
       // Try fallback search
-      return await this.fallbackSearch(query, limit);
+      return await this.fallbackSearch(query);
     }
   }
 
-  private static async fallbackSearch(query: string, limit: number): Promise<SearchResult[]> {
+  private static async fallbackSearch(query: string): Promise<SearchResult[]> {
     try {
       // For weather queries, provide specific information
       if (query.toLowerCase().includes('weather') && query.toLowerCase().includes('new york')) {
@@ -325,7 +335,7 @@ class AIProviderService {
     }
   }
 
-  static async getOpenAIResponse(messages: ChatMessage[]): Promise<string> {
+  static async getQwenResponse(messages: ChatMessage[]): Promise<string> {
     try {
       // Check if we need to search for current information
       const lastUserMessage = messages.filter(m => m.role === 'user').pop()?.content || '';
@@ -350,36 +360,36 @@ class AIProviderService {
         }
       }
 
-      const response = await openai.chat.completions.create({
+      const response = await qwen.chat.completions.create({
         messages: enhancedMessages,
-        model: PROVIDER_CONFIGS.openai.model,
-        temperature: PROVIDER_CONFIGS.openai.temperature,
-        max_tokens: PROVIDER_CONFIGS.openai.max_tokens,
+        model: PROVIDER_CONFIGS.qwen.model,
+        temperature: PROVIDER_CONFIGS.qwen.temperature,
+        max_tokens: PROVIDER_CONFIGS.qwen.max_tokens,
         stream: false,
       });
       
       const responseContent = response.choices[0]?.message?.content || '';
       
-      // Log OpenAI response for debugging
-      await DebugLogger.logModelResponse('OpenAI (gpt-4o-mini)', lastUserMessage, responseContent, hadSearchResults);
+      // Log Qwen response for debugging
+      await DebugLogger.logModelResponse('Qwen', lastUserMessage, responseContent, hadSearchResults);
       
       return responseContent;
     } catch (error) {
-      console.error('OpenAI API error:', error);
-      await DebugLogger.logError(error, 'OpenAI API error');
-      throw new Error(`OpenAI API error: ${error instanceof Error ? error.message : 'Unknown error'}`);
+      console.error('Qwen API error:', error);
+      await DebugLogger.logError(error, 'Qwen API error');
+      throw new Error(`Qwen API error: ${error instanceof Error ? error.message : 'Unknown error'}`);
     }
   }
 
-  static async compareWithGemini(question: string, groqResponse: string, openaiResponse: string): Promise<string> {
+  static async compareWithGemini(question: string, groqResponse: string, qwenResponse: string): Promise<string> {
     try {
-      const prompt = this.buildComparisonPrompt(question, groqResponse, openaiResponse);
+      const prompt = this.buildComparisonPrompt(question, groqResponse, qwenResponse);
       const result = await geminiModel.generateContent(prompt);
       const response = result.response;
       const finalResponse = response.text();
       
       // Log comparison results for debugging
-      await DebugLogger.logComparison(groqResponse, openaiResponse, finalResponse, question);
+      await DebugLogger.logComparison(groqResponse, qwenResponse, finalResponse, question);
       
       return finalResponse;
     } catch (error) {
@@ -389,14 +399,14 @@ class AIProviderService {
     }
   }
 
-  private static buildComparisonPrompt(question: string, groqResponse: string, openaiResponse: string): string {
+  private static buildComparisonPrompt(question: string, groqResponse: string, qwenResponse: string): string {
     return `You are an AI response evaluator with access to current information. Given a user's question and two AI responses, analyze and compare them to determine which provides the better answer. Then provide the best response or a combination of both if beneficial.
 
 User Question: "${question}"
 
 Response A (Groq/Llama): "${groqResponse}"
 
-Response B (OpenAI/GPT): "${openaiResponse}"
+Response B (Qwen): "${qwenResponse}"
 
 Please evaluate both responses based on:
 1. Accuracy and factual correctness (especially for current events and recent information)
@@ -450,7 +460,7 @@ class StreamingService {
     });
   }
 
-  static async createProviderStream(provider: 'groq' | 'openai', messages: ChatMessage[]): Promise<Response> {
+  static async createProviderStream(provider: 'groq' | 'qwen', messages: ChatMessage[]): Promise<Response> {
     const encoder = new TextEncoder();
     let stream;
 
@@ -477,12 +487,12 @@ class StreamingService {
       }
     }
 
-    if (provider === 'openai') {
-      stream = await openai.chat.completions.create({
+    if (provider === 'qwen') {
+      stream = await qwen.chat.completions.create({
         messages: enhancedMessages,
-        model: PROVIDER_CONFIGS.openai.model,
-        temperature: PROVIDER_CONFIGS.openai.temperature,
-        max_tokens: PROVIDER_CONFIGS.openai.max_tokens,
+        model: PROVIDER_CONFIGS.qwen.model,
+        temperature: PROVIDER_CONFIGS.qwen.temperature,
+        max_tokens: PROVIDER_CONFIGS.qwen.max_tokens,
         stream: true,
       });
     } else {
@@ -549,17 +559,17 @@ class ChatRequestHandler {
         .filter(m => m.role === 'user')
         .pop()?.content || '';
       
-      const [groqResponse, openaiResponse] = await Promise.all([
+      const [groqResponse, qwenResponse] = await Promise.all([
         AIProviderService.getGroqResponse(messages)
           .catch(err => `Error getting Groq response: ${err.message}`),
-        AIProviderService.getOpenAIResponse(messages)
-          .catch(err => `Error getting OpenAI response: ${err.message}`)
+        AIProviderService.getQwenResponse(messages)
+          .catch(err => `Error getting Qwen response: ${err.message}`)
       ]);
 
       const bestResponse = await AIProviderService.compareWithGemini(
         latestUserMessage, 
         groqResponse, 
-        openaiResponse
+        qwenResponse
       );
 
       return StreamingService.createSSEStream(bestResponse, {
@@ -573,7 +583,7 @@ class ChatRequestHandler {
     }
   }
 
-  static async handleSingleProviderMode(provider: 'groq' | 'openai', messages: ChatMessage[]): Promise<Response> {
+  static async handleSingleProviderMode(provider: 'groq' | 'qwen', messages: ChatMessage[]): Promise<Response> {
     try {
       return await StreamingService.createProviderStream(provider, messages);
     } catch (error) {
@@ -583,15 +593,20 @@ class ChatRequestHandler {
   }
 }
 
+interface RequestBody {
+  messages: ChatMessage[];
+  provider?: 'groq' | 'qwen' | 'compare';
+}
+
 // Request validation
-function validateRequest(body: any): ChatRequest {
+function validateRequest(body: RequestBody): ChatRequest {
   const { messages, provider = 'compare' } = body;
 
   if (!messages || !Array.isArray(messages)) {
     throw new Error('Messages array is required');
   }
 
-  if (!['groq', 'openai', 'compare'].includes(provider)) {
+  if (!['groq', 'qwen', 'compare'].includes(provider)) {
     throw new Error('Invalid provider specified');
   }
 
@@ -616,7 +631,7 @@ export async function POST(request: NextRequest) {
         break;
       
       case 'groq':
-      case 'openai':
+      case 'qwen':
         response = await ChatRequestHandler.handleSingleProviderMode(provider, messages);
         break;
       
